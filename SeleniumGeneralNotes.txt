@@ -1,0 +1,46 @@
+Section 19 Framework Part2 - Design Pattern - Page Object & Factory Implementation
+==================================================================================
+
+https://rahulshettyacademy.com/dropdownsPractise/
+
+https://rahulshettyacademy.com/angularpractice/
+
+https://rahulshettyacademy.com/AutomationPractice/
+
+https://rahulshettyacademy.com/seleniumPractise/#/
+
+https://the-internet.herokuapp.com/ --> Dynamic Loading
+
+https://the-internet.herokuapp.com/dynamic_loading/1
+
+https://rahulshettyacademy.com/loginpagePractise/
+
+
+https://rahulshettyacademy.com/loginpagePractise/
+
+https://jqueryui.com/droppable/
+
+https://rahulshettyacademy.com/AutomationPractice/ <--
+
+https://rahulshettyacademy.com/seleniumPractise/#/offers
+
+
+https://rahulshettyacademy.com/angularAppdemo
+
+https://chromedevtools.github.io/devtools-protocol/
+
+https://earth.google.com/web/
+
+
+httpbin.org/basic-auth/foo/bar
+Username = foo
+password = bar
+
+
+https://rahulshettyacademy.com/client/#/auth/login <---{Used}
+ab12@yopmail.com
+Abc#1234
+============================================================================================================================
+
+164
+
